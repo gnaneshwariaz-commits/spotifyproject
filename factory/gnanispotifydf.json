@@ -1,0 +1,16 @@
+{
+	"name": "gnanispotifydf",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "846feaca-0044-42a5-adf5-3398c1a45488",
+		"tenantId": "a7cc0532-aa64-4adf-ac6a-39422e42cb7b"
+	}
+}
